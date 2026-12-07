@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/includes/bootstrap.php'; if(logged_in())log_action($pdo,'Logout','User signed out');$_SESSION=[];session_destroy();header('Location: login.php');exit; ?>
